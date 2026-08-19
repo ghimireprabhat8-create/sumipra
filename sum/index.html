@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Prabhat ❤️ Sumina</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(circle at top left, #ffdce7, transparent 35%),
+        radial-gradient(circle at bottom right, #ffc1d4, transparent 35%),
+        linear-gradient(135deg, #fff0f5, #ffe4ec);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    color: #482936;
+}
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+
+    pointer-events: none;
+
+    opacity: 0;
+
+    z-index: 0;
+
+    animation: floatHeart linear forwards;
+}
+
+@keyframes floatHeart {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 0.45;
+    }
+
+    80% {
+        opacity: 0.35;
+    }
+
+    100% {
+        transform: translateY(-115vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   MAIN CARD
+========================= */
+
+.card {
+
+    width: min(95%, 460px);
+
+    min-height: 610px;
+
+    position: relative;
+
+    z-index: 2;
+
+    background: rgba(255,255,255,0.84);
+
+    backdrop-filter: blur(18px);
+
+    border:
+        1px solid
+        rgba(255,255,255,0.9);
+
+    border-radius: 30px;
+
+    padding: 32px 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 25px 70px
+        rgba(172,63,103,0.18);
+}
+
+
+/* =========================
+   PHOTOS
+========================= */
+
+.photos {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    height: 170px;
+
+    margin: 12px auto 25px;
+}
+
+
+.person-photo {
+
+    width: 145px;
+
+    height: 165px;
+
+    object-fit: cover;
+
+    border-radius: 25px;
+
+    border: 5px solid white;
+
+    box-shadow:
+        0 12px 30px
+        rgba(167,52,92,0.2);
+}
+
+
+.photo-left {
+
+    transform:
+        rotate(-6deg)
+        translateX(12px);
+}
+
+
+.photo-right {
+
+    transform:
+        rotate(6deg)
+        translateX(-12px);
+}
+
+
+.middle-heart {
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform:
+        translate(-50%,-50%);
+
+    width: 54px;
+
+    height: 54px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 28px;
+
+    z-index: 4;
+
+    box-shadow:
+        0 8px 25px
+        rgba(210,50,100,0.25);
+
+    animation:
+        heartbeat
+        1.4s infinite;
+}
+
+
+@keyframes heartbeat {
+
+    0%,100% {
+
+        transform:
+            translate(-50%,-50%)
+            scale(1);
+    }
+
+    50% {
+
+        transform:
+            translate(-50%,-50%)
+            scale(1.14);
+    }
+
+}
+
+
+.names {
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    color: #b35878;
+
+    letter-spacing: 0.6px;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+h1 {
+
+    font-size: 29px;
+
+    line-height: 1.3;
+
+    color: #b23968;
+
+    margin-bottom: 14px;
+}
+
+
+p {
+
+    font-size: 16px;
+
+    color: #70505c;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+
+    min-height: 110px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+
+button {
+
+    border: none;
+
+    outline: none;
+
+    cursor: pointer;
+
+    padding:
+        15px
+        29px;
+
+    border-radius: 50px;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    transition: 0.2s ease;
+}
+
+
+.yes-btn {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff5d8f,
+            #e63b73
+        );
+
+    color: white;
+
+    box-shadow:
+        0 10px 25px
+        rgba(230,59,115,0.3);
+}
+
+
+.yes-btn:hover {
+
+    transform:
+        scale(1.08);
+}
+
+
+.no-btn {
+
+    background: white;
+
+    color: #c34470;
+
+    border:
+        2px solid
+        #ffc0d4;
+
+    position: relative;
+
+    z-index: 9999;
+}
+
+
+.tiny {
+
+    font-size: 13px;
+
+    color: #a27080;
+
+    margin-top: 8px;
+}
+
+
+/* =========================
+   QUESTIONS
+========================= */
+
+.progress {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    margin-bottom: 25px;
+}
+
+
+.dot {
+
+    height: 8px;
+
+    width: 8px;
+
+    background: #f3bbc9;
+
+    border-radius: 10px;
+
+    transition: 0.2s;
+}
+
+
+.dot.active {
+
+    width: 24px;
+
+    background: #e84779;
+}
+
+
+.question-emoji {
+
+    font-size: 72px;
+
+    margin: 20px 0;
+}
+
+
+.options {
+
+    display: grid;
+
+    gap: 12px;
+
+    margin-top: 20px;
+}
+
+
+.option {
+
+    width: 100%;
+
+    background: white;
+
+    color: #a63059;
+
+    border:
+        1px solid
+        #ffd1df;
+
+    padding: 15px;
+}
+
+
+.option:hover {
+
+    background: #fff0f5;
+
+    transform:
+        translateY(-2px);
+}
+
+
+/* =========================
+   DATE BOX
+========================= */
+
+.date-box {
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f5,
+            #ffe1eb
+        );
+
+    border:
+        1px solid
+        #ffd6e2;
+
+    border-radius: 22px;
+
+    padding: 22px;
+
+    margin-top: 18px;
+}
+
+
+.date {
+
+    font-size: 34px;
+
+    color: #d93369;
+
+    font-weight: 900;
+
+    margin: 7px 0;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+.fade {
+
+    animation:
+        fadeIn
+        0.45s ease;
+}
+
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(12px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+.celebrate {
+
+    font-size: 80px;
+
+    margin-bottom: 14px;
+
+    animation:
+        pop
+        0.7s ease;
+}
+
+
+@keyframes pop {
+
+    0% {
+
+        transform:
+            scale(0);
+    }
+
+    70% {
+
+        transform:
+            scale(1.2);
+    }
+
+    100% {
+
+        transform:
+            scale(1);
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:480px) {
+
+    body {
+
+        padding: 12px;
+    }
+
+    .card {
+
+        width: 97%;
+
+        min-height: 590px;
+
+        padding:
+            25px
+            18px
+            30px;
+    }
+
+    .photos {
+
+        height: 150px;
+    }
+
+    .person-photo {
+
+        width: 125px;
+
+        height: 145px;
+    }
+
+    h1 {
+
+        font-size: 26px;
+    }
+
+    button {
+
+        padding:
+            14px
+            23px;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+<div id="content" class="fade">
+
+
+    <div class="photos">
+
+
+        <img
+            src="prabhat.jpeg"
+            class="person-photo photo-left"
+            alt="Prabhat">
+
+
+        <div class="middle-heart">
+
+            ❤️
+
+        </div>
+
+
+        <img
+            src="sumina.jpeg"
+            class="person-photo photo-right"
+            alt="Sumina">
+
+
+    </div>
+
+
+    <div class="names">
+
+        PRABHAT ❤️ SUMINA
+
+    </div>
+
+
+    <h1>
+
+        Hey Sumina... 👀❤️
+
+    </h1>
+
+
+    <p>
+
+        Prabhat has one very important
+        question for you.
+
+        <br><br>
+
+        <strong>
+
+            Are you ready for our date?
+
+        </strong>
+
+    </p>
+
+
+    <div class="buttons">
+
+
+        <button
+            class="yes-btn"
+            id="yesBtn">
+
+            YES ❤️
+
+        </button>
+
+
+        <button
+            class="no-btn"
+            id="noBtn">
+
+            NO 😒
+
+        </button>
+
+
+    </div>
+
+
+    <div class="tiny">
+
+        Choose carefully... 👀
+
+    </div>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+
+/* ==================================================
+   WEB3FORMS ACCESS KEY
+================================================== */
+
+const ACCESS_KEY =
+"f6ee4d86-e195-4597-ac64-37ef0834f18b";
+
+
+/* ==================================================
+   QUESTIONS
+================================================== */
+
+const questions = [
+
+
+    {
+
+        emoji: "🥰",
+
+        title:
+            "Good choice, Sumina ❤️",
+
+        question:
+            "How excited are you to see me?",
+
+        key:
+            "excitement",
+
+        options: [
+
+            "A little 😌",
+
+            "Very excited 🥰",
+
+            "WAY too excited 😭❤️"
+
+        ]
+
+    },
+
+
+    {
+
+        emoji: "🍕",
+
+        title:
+            "Important question...",
+
+        question:
+            "What should we do first?",
+
+        key:
+            "first_plan",
+
+        options: [
+
+            "Food first 😋",
+
+            "Coffee first ☕",
+
+            "You decide, Prabhat ❤️"
+
+        ]
+
+    },
+
+
+    {
+
+        emoji: "📸",
+
+        title:
+            "One more thing...",
+
+        question:
+            "Are we taking cute pictures together?",
+
+        key:
+            "pictures",
+
+        options: [
+
+            "Obviously 📸❤️",
+
+            "Maybeee 🤭",
+
+            "100 pictures minimum 😂"
+
+        ]
+
+    },
+
+
+    {
+
+        emoji: "💌",
+
+        title:
+            "Okay... one serious question ❤️",
+
+        question:
+            "Sumina, I love you. Do you love me too? 🥺❤️",
+
+        key:
+            "love_answer",
+
+        options: [
+
+            "I LOVE YOU TOO ❤️",
+
+            "More than you know 🥺❤️",
+
+            "Obviously, idiot 😂❤️"
+
+        ]
+
+    },
+
+
+    {
+
+        emoji: "❤️",
+
+        title:
+            "Final question...",
+
+        question:
+            "So Sumina... is it officially a date?",
+
+        key:
+            "official_date",
+
+        options: [
+
+            "YESSS ❤️",
+
+            "Definitely 🥰",
+
+            "You already know 😌❤️"
+
+        ]
+
+    }
+
+
+];
+
+
+/* ==================================================
+   ANSWERS
+================================================== */
+
+let currentQuestion = 0;
+
+
+let userAnswers = {
+
+    visitor_name:
+        "Sumina Pyakurel",
+
+    accepted_date:
+        false,
+
+    excitement:
+        "",
+
+    first_plan:
+        "",
+
+    pictures:
+        "",
+
+    love_answer:
+        "",
+
+    official_date:
+        ""
+
+};
+
+
+/* ==================================================
+   SESSION STORAGE
+================================================== */
+
+function saveSession() {
+
+    sessionStorage.setItem(
+
+        "suminaDateAnswers",
+
+        JSON.stringify(
+            userAnswers
+        )
+
+    );
+
+}
+
+
+/* ==================================================
+   FLOATING HEARTS
+================================================== */
+
+function createHeart() {
+
+    const heart =
+        document.createElement(
+            "div"
+        );
+
+
+    heart.className =
+        "heart";
+
+
+    const hearts = [
+
+        "❤️",
+
+        "💕",
+
+        "💖",
+
+        "💗",
+
+        "🩷"
+
+    ];
+
+
+    heart.innerHTML =
+
+        hearts[
+
+            Math.floor(
+
+                Math.random() *
+
+                hearts.length
+
+            )
+
+        ];
+
+
+    heart.style.left =
+
+        Math.random() *
+
+        100 +
+
+        "vw";
+
+
+    heart.style.fontSize =
+
+        14 +
+
+        Math.random() *
+
+        20 +
+
+        "px";
+
+
+    heart.style.animationDuration =
+
+        6 +
+
+        Math.random() *
+
+        5 +
+
+        "s";
+
+
+    document.body.appendChild(
+        heart
+    );
+
+
+    setTimeout(
+
+        () =>
+            heart.remove(),
+
+        11000
+
+    );
+
+}
+
+
+setInterval(
+
+    createHeart,
+
+    750
+
+);
+
+
+/* ==================================================
+   RUNAWAY NO BUTTON
+================================================== */
+
+const noBtn =
+    document.getElementById(
+        "noBtn"
+    );
+
+
+let noAttempts = 0;
+
+
+const noTexts = [
+
+    "NO 😒",
+
+    "Are you sure? 👀",
+
+    "Wrong button 😂",
+
+    "Nice try 🤭",
+
+    "Not allowed 😌",
+
+    "Try again 😂",
+
+    "Catch me first 😭",
+
+    "Click YES ❤️"
+
+];
+
+
+function moveNoButton(event) {
+
+    if(event) {
+
+        event.preventDefault();
+
+    }
+
+
+    noAttempts++;
+
+
+    noBtn.innerText =
+
+        noTexts[
+
+            noAttempts %
+
+            noTexts.length
+
+        ];
+
+
+    noBtn.style.position =
+        "fixed";
+
+
+    const padding = 20;
+
+
+    const maxX =
+
+        window.innerWidth -
+
+        noBtn.offsetWidth -
+
+        padding;
+
+
+    const maxY =
+
+        window.innerHeight -
+
+        noBtn.offsetHeight -
+
+        padding;
+
+
+    const randomX =
+
+        Math.max(
+
+            padding,
+
+            Math.random() *
+
+            maxX
+
+        );
+
+
+    const randomY =
+
+        Math.max(
+
+            padding,
+
+            Math.random() *
+
+            maxY
+
+        );
+
+
+    noBtn.style.left =
+
+        randomX +
+
+        "px";
+
+
+    noBtn.style.top =
+
+        randomY +
+
+        "px";
+
+
+    noBtn.style.transform =
+
+        `rotate(${Math.random() * 12 - 6}deg)`;
+
+}
+
+
+/* DESKTOP */
+
+noBtn.addEventListener(
+
+    "mouseenter",
+
+    moveNoButton
+
+);
+
+
+/* MOBILE */
+
+noBtn.addEventListener(
+
+    "pointerdown",
+
+    moveNoButton
+
+);
+
+
+/* ==================================================
+   YES BUTTON
+================================================== */
+
+document
+
+    .getElementById(
+        "yesBtn"
+    )
+
+    .addEventListener(
+
+        "click",
+
+        startQuestions
+
+    );
+
+
+function startQuestions() {
+
+
+    userAnswers.accepted_date =
+        true;
+
+
+    saveSession();
+
+
+    if(noBtn) {
+
+        noBtn.remove();
+
+    }
+
+
+    currentQuestion = 0;
+
+
+    showQuestion();
+
+}
+
+
+/* ==================================================
+   SHOW QUESTION
+================================================== */
+
+function showQuestion() {
+
+
+    const question =
+
+        questions[
+            currentQuestion
+        ];
+
+
+    const content =
+
+        document.getElementById(
+            "content"
+        );
+
+
+    let progressHTML =
+        "";
+
+
+    questions.forEach(
+
+        (_, index) => {
+
+
+            progressHTML += `
+
+                <div
+
+                    class="dot ${
+                        index === currentQuestion
+                        ?
+                        "active"
+                        :
+                        ""
+                    }">
+
+                </div>
+
+            `;
+
+        }
+
+    );
+
+
+    let optionsHTML =
+        "";
+
+
+    question.options.forEach(
+
+        (option,index) => {
+
+
+            optionsHTML += `
+
+                <button
+
+                    class="option"
+
+                    onclick="chooseAnswer(${index})">
+
+                    ${option}
+
+                </button>
+
+            `;
+
+        }
+
+    );
+
+
+    content.innerHTML = `
+
+
+        <div class="fade">
+
+
+            <div class="progress">
+
+                ${progressHTML}
+
+            </div>
+
+
+            <div class="question-emoji">
+
+                ${question.emoji}
+
+            </div>
+
+
+            <h1>
+
+                ${question.title}
+
+            </h1>
+
+
+            <p>
+
+                ${question.question}
+
+            </p>
+
+
+            <div class="options">
+
+                ${optionsHTML}
+
+            </div>
+
+
+        </div>
+
+
+    `;
+
+}
+
+
+/* ==================================================
+   CHOOSE ANSWER
+================================================== */
+
+function chooseAnswer(index) {
+
+
+    const question =
+
+        questions[
+            currentQuestion
+        ];
+
+
+    userAnswers[
+        question.key
+    ] =
+
+        question.options[
+            index
+        ];
+
+
+    saveSession();
+
+
+    currentQuestion++;
+
+
+    if(
+
+        currentQuestion <
+
+        questions.length
+
+    ) {
+
+
+        showQuestion();
+
+
+    } else {
+
+
+        submitAnswers();
+
+
+    }
+
+}
+
+
+/* ==================================================
+   SEND ANSWERS TO PRABHAT EMAIL
+================================================== */
+
+async function submitAnswers() {
+
+
+    /*
+       Sumina लाई final page
+       तुरुन्तै देखाउने
+    */
+
+    showFinal();
+
+
+    const data = {
+
+
+        access_key:
+            ACCESS_KEY,
+
+
+        subject:
+            "❤️ Sumina answered your date website",
+
+
+        from_name:
+            "Prabhat ❤️ Sumina Date Website",
+
+
+        name:
+            "Sumina Pyakurel",
+
+
+        "Ready for Date":
+
+            userAnswers.accepted_date
+            ?
+            "YES ❤️"
+            :
+            "NO",
+
+
+        "Excitement":
+
+            userAnswers.excitement,
+
+
+        "First Plan":
+
+            userAnswers.first_plan,
+
+
+        "Pictures Together":
+
+            userAnswers.pictures,
+
+
+        "Love Answer":
+
+            userAnswers.love_answer,
+
+
+        "Official Date":
+
+            userAnswers.official_date
+
+    };
+
+
+    try {
+
+
+        const response =
+
+            await fetch(
+
+                "https://api.web3forms.com/submit",
+
+                {
+
+                    method:
+                        "POST",
+
+
+                    headers: {
+
+                        "Content-Type":
+                            "application/json",
+
+                        "Accept":
+                            "application/json"
+
+                    },
+
+
+                    body:
+
+                        JSON.stringify(
+                            data
+                        )
+
+                }
+
+            );
+
+
+        const result =
+
+            await response.json();
+
+
+        console.log(
+
+            "Response sent:",
+
+            result
+
+        );
+
+
+    } catch(error) {
+
+
+        console.log(
+
+            "Could not send response:",
+
+            error
+
+        );
+
+    }
+
+}
+
+
+/* ==================================================
+   FINAL PAGE
+================================================== */
+
+function showFinal() {
+
+
+    const content =
+
+        document.getElementById(
+            "content"
+        );
+
+
+    content.innerHTML = `
+
+
+        <div class="fade">
+
+
+            <div class="photos">
+
+
+                <img
+
+                    src="prabhat.jpeg"
+
+                    class="
+                        person-photo
+                        photo-left
+                    "
+
+                    alt="Prabhat">
+
+
+                <div class="middle-heart">
+
+                    ❤️
+
+                </div>
+
+
+                <img
+
+                    src="sumina.jpeg"
+
+                    class="
+                        person-photo
+                        photo-right
+                    "
+
+                    alt="Sumina">
+
+
+            </div>
+
+
+            <div class="celebrate">
+
+                🥰
+
+            </div>
+
+
+            <h1>
+
+                It's a Date, Sumina! ❤️
+
+            </h1>
+
+
+            <p>
+
+                No backing out now 😌
+
+                <br><br>
+
+                Prabhat is officially
+                stealing you for a date.
+
+            </p>
+
+
+            <div class="date-box">
+
+
+                <div
+                    style="
+                    font-size:14px;
+                    color:#966074;
+                    font-weight:700;
+                    ">
+
+                    SAVE THE DATE
+
+                </div>
+
+
+                <div class="date">
+
+                    9th Bhadra ❤️
+
+                </div>
+
+
+                <div
+                    style="
+                    font-size:15px;
+                    color:#74515e;
+                    font-weight:700;
+                    ">
+
+                    Sumina + Prabhat 🫶
+
+                </div>
+
+
+            </div>
+
+
+            <p
+                style="
+                margin-top:25px;
+                margin-bottom:0;
+                ">
+
+                Can't wait to see you,
+                pretty girl. ❤️
+
+            </p>
+
+
+        </div>
+
+
+    `;
+
+
+    celebrate();
+
+}
+
+
+/* ==================================================
+   CELEBRATION
+================================================== */
+
+function celebrate() {
+
+
+    for(
+
+        let i = 0;
+
+        i < 40;
+
+        i++
+
+    ) {
+
+
+        setTimeout(
+
+            createHeart,
+
+            i * 70
+
+        );
+
+    }
+
+}
+
+
+</script>
+
+</body>
+
+</html>
